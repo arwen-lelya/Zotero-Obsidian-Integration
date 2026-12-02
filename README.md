@@ -10,7 +10,7 @@ Install Community Plugins: Zotero Integration, Templater.
 ## 1. Community Plugin: Zotero Integration
 
 ### Citation Format
-![[attachments/Bildschirmfoto 2024-11-04 um 09.26.52.png]]
+![Stept 1](attachments/Bildschirmfoto 2024-11-04 um 09.26.52.png)
 
 Give your citation format a name, choose "formatted citation" and link it to the citation style you want to use, for example "Geistes- und Kulturwissenschaften (Heilmann)".
 
@@ -19,7 +19,7 @@ Output Format: Formatted Citation
 Citation Style: Geistes- und Kulturwissenschaften (Heilmann)
 
 ### Create research note
-![[attachments/Bildschirmfoto 2024-11-04 um 09.21.11.png]]
+![Step 2](attachments/Bildschirmfoto 2024-11-04 um 09.21.11.png)
 
 Fill out the other text boxes for the individual research notes, e.g. the notes linked to the corresponding entries in your Zotero library.
 
@@ -34,12 +34,12 @@ Bibliography Style: Geistes- und Kulturwissenschaften (Heilmann)
 
 ### Import Image Settings
 
-![[attachments/Bildschirmfoto 2024-11-04 um 09.21.56.png]]
+![Step 3](attachments/Bildschirmfoto 2024-11-04 um 09.21.56.png)
 
 ## 2. Templater
-![[attachments/Pasted image 20250128093059.png]]
+![Step 4](attachments/Pasted image 20250128093059.png)
 ## 3. Templates
-In your folder "Templates", create a new file and use this Zotero template for your literature notes: [[Zotero]].
+In your folder "Templates", create a new file and use this Zotero template for your literature notes: ![Template](Zotero.md).
 
 ### Coloured callouts
 Open a text editor, define colour codes in a css file (example see below).
@@ -136,11 +136,11 @@ My callouts have values for the light and the dark theme mode. I have different 
 	`authEtAl2(creator = "*", initials = false, sep = "_").fold + "_" + year`
 
 
-![[attachments/Pasted image 20261202092915.png]]
+![Better BibTeX](attachments/Pasted image 20261202092915.png)
 
 3. Tip: If it stops working, try clearing the cache.
 
-![[attachments/Pasted image 20261202093157.png]]
+![Cache](attachments/Pasted image 20261202093157.png)
 
 ## 2. MarkDB-Connect
 1. Install plugin ["MarkDB-Connect"](https://github.com/daeh/zotero-markdb-connect).
@@ -154,11 +154,11 @@ My callouts have values for the light and the dark theme mode. I have different 
 Optional: If you want Zotero to automatically rename your saved PDFs (handy for browsing in your file manager!), you can define the naming scheme.
 
 1. Preferences > General > "File Renaming", click "Configure File Renaming..."
-![[attachments/Pasted image 20261202094048.png]]
+![File Renaming #1](attachments/Pasted image 20261202094048.png)
 
 2. Toggle on "Automatically rename ..." and define format, e.g.:
 
-![[attachments/Pasted image 20261202094131.png]]
+![File Renaming #2](attachments/Pasted image 20261202094131.png)
 
 Optional customisation:
 **case:** Converts case of a variable, following values are accepted: `upper`, `lower`, `sentence`, `title`, `hyphen`, `snake`, `camel`. E.g., `{{ title case="snake" }}` will result in `title_written_like_this` in the file name.
@@ -168,9 +168,9 @@ For more customisation, check [Zotero's documentation.](https://www.zotero.org/s
 
 3. For renaming files that have been added before this settin: Right-clicking on the saved PDF in Zotero and choose "Reindex item":
 
-![[attachments/Pasted image 20261202094421.png]]
+![File Renaming #3](attachments/Pasted image 20261202094421.png)
 
 
 # Author
 Patrizia Ellis Huber
-patrizia.huber (at) proton.me | [Blsky](https://bsky.app/profile/arwen-lelya.bsky.social)
+patrizia.huber (at) proton.me | ![Blsky](https://bsky.app/profile/arwen-lelya.bsky.social)
