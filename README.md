@@ -154,9 +154,10 @@ My callouts have values for the light and the dark theme mode. I have different 
 Optional: If you want Zotero to automatically rename your saved PDFs (handy for browsing in your file manager!), you can define the naming scheme.
 
 1. Preferences > General > "File Renaming", click "Configure File Renaming..."
-![File Renaming #1](attachments/Pasted image 20261202094048.png)
 
-2. Toggle on "Automatically rename ..." and define format, e.g.:
+![File Renaming #1](.../attachments/Pasted image 20261202094048.png)
+
+3. Toggle on "Automatically rename ..." and define format, e.g.:
 
 ![File Renaming #2](attachments/Pasted image 20261202094131.png)
 
